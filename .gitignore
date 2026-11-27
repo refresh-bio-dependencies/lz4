@@ -50,3 +50,6 @@ tmp*
 # generated Windows resource files
 lib/*.rc
 programs/*.rc
+
+# Visual Studio build (refresh_prebuild)
+/build_vs/
